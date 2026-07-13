@@ -36,7 +36,7 @@
 - Re-ran the privacy/path scan and npm audit after hardening; no personal paths,
   private machine identifiers, high-severity findings, or dependency
   vulnerabilities were found.
-- Kept publication explicitly pending; no GitHub or npm resources were created.
+- Kept repository and npm publication explicitly pending at that checkpoint.
 - Added paired English and Simplified Chinese README, architecture, changelog,
   contribution, security, conduct, license-guide, and translation-policy files.
 - Added separate English and Simplified Chinese issue forms, a bilingual pull
@@ -48,3 +48,6 @@
   an English-first repository with one complete Simplified Chinese README;
   governance, metadata, issue forms, pull request guidance, changelog, license,
   and architecture now retain a single English canonical source.
+- Created the `repoprimer` GitHub organization, skipped the optional member
+  invitation step, and verified the organization homepage at
+  `https://github.com/repoprimer`; repository publication remains pending.

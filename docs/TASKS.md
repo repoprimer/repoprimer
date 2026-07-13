@@ -25,7 +25,7 @@ Last updated: 2026-07-13
 - [ ] Test with one additional MCP-compatible client.
 - [ ] Recruit 3–5 external testers and validate the two-minute setup flow.
 - [x] Audit the repository for secrets, personal paths, and VoxPilot-specific code.
-- [ ] Reserve or create the `repoprimer` GitHub organization.
+- [x] Reserve or create the `repoprimer` GitHub organization.
 - [ ] Create `repoprimer/repoprimer` and enable private vulnerability reporting.
 - [ ] Configure branch protection and required CI checks.
 - [ ] Create the `@repoprimer` npm organization/package namespace.

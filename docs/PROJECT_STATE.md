@@ -10,12 +10,13 @@ state into compact, read-only MCP context.
 
 ## Current phase
 
-Functional local `0.1.0-alpha.0`. The project is not published.
+Functional local `0.1.0-alpha.0`. The GitHub organization now exists; the
+repository and package are not yet published.
 
 ## Confirmed identity
 
 - Product: RepoPrimer
-- Planned GitHub organization: `repoprimer`
+- GitHub organization: `repoprimer` (created 2026-07-13)
 - Planned repository: `repoprimer/repoprimer`
 - Planned npm package: `@repoprimer/mcp`
 - CLI command: `repoprimer`
@@ -55,11 +56,13 @@ embeddings, cloud services, telemetry, and a database.
   architecture documentation use English as the canonical language. A complete
   Simplified Chinese README provides the secondary onboarding path. CI
   foundations are present.
-- GitHub organization/repository do not yet exist.
+- The GitHub organization exists at `https://github.com/repoprimer`; the
+  `repoprimer/repoprimer` repository has not yet been created.
 - npm package has not been published.
 - MCP Registry entry has not been created.
 
 ## Next milestone
 
-Run the CI matrix on a remote repository, connect one additional MCP client, and
-begin the compatibility migration that lets VoxPilot consume RepoPrimer core.
+Create and push the public `repoprimer/repoprimer` repository, run its CI matrix,
+connect one additional MCP client, and begin the compatibility migration that
+lets VoxPilot consume RepoPrimer core.
