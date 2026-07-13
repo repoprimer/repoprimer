@@ -54,12 +54,9 @@ an individual is officially representing the community in public spaces.
 
 ## Enforcement
 
-After the GitHub organization is created, instances of abusive, harassing, or
-otherwise unacceptable behavior may be reported privately through a contact
-method listed on the `repoprimer` organization profile. Before that channel is
-available, contact the maintainer privately through the maintainer's GitHub
-profile. Reports will be handled with respect for the privacy and security of
-the reporter.
+Instances of abusive, harassing, or otherwise unacceptable behavior may be
+reported privately to the maintainer at <distillaionline@gmail.com>. Reports
+will be handled with respect for the privacy and security of the reporter.
 
 All community leaders are obligated to respect the privacy and security of the
 reporter of any incident.

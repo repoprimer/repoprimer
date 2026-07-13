@@ -9,9 +9,9 @@ Markdown documentation you already maintain with live Git state, then exposes
 a compact startup brief to Codex, Claude, Cursor, and other MCP-compatible
 coding agents.
 
-> Status: early development. The GitHub repository and npm package have not
-> been published yet. The package commands below describe the intended public
-> interface; use the source workflow while developing locally.
+> Status: early development. The npm package has not been published yet. The
+> package commands below describe the intended public interface; use the
+> source workflow while developing locally.
 
 ## Why RepoPrimer?
 
@@ -93,9 +93,6 @@ npm test
 node dist/cli.js doctor
 node dist/cli.js serve
 ```
-
-The clone URL is reserved for the planned public repository and will not work
-until that repository is created.
 
 ## Project documents
 

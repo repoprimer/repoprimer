@@ -8,8 +8,8 @@ RepoPrimer 是一个 local-first、运行时只读的项目交接层。它把项
 Markdown 文档与实时 Git 状态组合成紧凑的开工简报，并通过 MCP 提供给 Codex、
 Claude、Cursor 等编码 Agent。
 
-> 当前状态：早期开发。GitHub 仓库与 npm 包尚未公开发布。下文中的包命令是
-> 计划中的公共接口；本地开发阶段请使用源码流程。
+> 当前状态：早期开发。npm 包尚未公开发布。下文中的包命令是计划中的公共接口；
+> 本地开发阶段请使用源码流程。
 
 ## 为什么做 RepoPrimer
 
@@ -86,8 +86,6 @@ npm test
 node dist/cli.js doctor
 node dist/cli.js serve
 ```
-
-上述仓库地址是为计划中的公开仓库预留的；仓库创建前无法访问。
 
 ## 项目文档
 

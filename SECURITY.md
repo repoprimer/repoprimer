@@ -20,11 +20,10 @@ evaluation and should not be treated as production-supported software.
 Do not disclose a suspected vulnerability in a public issue, discussion, pull
 request, or social-media post.
 
-After the GitHub organization and repository are created, use GitHub's private
-vulnerability reporting for `repoprimer/repoprimer`. Until that private channel
-exists, contact the maintainer through a private contact method listed on the
-maintainer's GitHub profile. Do not send sensitive repository contents unless
-the maintainer explicitly requests a minimal encrypted sample.
+Use GitHub's private vulnerability reporting for `repoprimer/repoprimer`, or
+email the maintainer at <distillaionline@gmail.com>. Do not send sensitive
+repository contents unless the maintainer explicitly requests a minimal
+encrypted sample.
 
 Include, when possible:
 
