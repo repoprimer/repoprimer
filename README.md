@@ -72,23 +72,26 @@ resolves and validates paths against the local registry before reading.
 
 ## Quick start
 
-### Public package (after the first release)
+### Public package
+
+The current release is a pre-release published under the `alpha` dist-tag, so
+install it with `@alpha` rather than `@latest`.
 
 Initialize or register a project explicitly:
 
 ```sh
-npx -y @repoprimer/mcp@latest init
-npx -y @repoprimer/mcp@latest context
+npx -y @repoprimer/mcp@alpha init
+npx -y @repoprimer/mcp@alpha context
 ```
 
 Add the MCP server to Codex:
 
 ```sh
-codex mcp add repoprimer -- npx -y @repoprimer/mcp@latest serve
+codex mcp add repoprimer -- npx -y @repoprimer/mcp@alpha serve
 ```
 
-For long-lived MCP configuration, pin a tested package version instead of
-using `latest`.
+For long-lived MCP configuration, pin an exact tested version instead of a
+moving dist-tag.
 
 ### Local development
 

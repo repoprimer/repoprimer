@@ -65,22 +65,26 @@ RepoPrimer 不记录所有对话，也不试图取代知识库。它只读取用
 
 ## 快速开始
 
-### 首个公开版本发布后
+### 公开包
+
+当前发布为预发布版本，位于 `alpha` dist-tag 下，因此安装时用 `@alpha` 而非
+`@latest`。
 
 显式初始化或注册当前项目：
 
 ```sh
-npx -y @repoprimer/mcp@latest init
-npx -y @repoprimer/mcp@latest context
+npx -y @repoprimer/mcp@alpha init
+npx -y @repoprimer/mcp@alpha context
 ```
 
 添加到 Codex：
 
 ```sh
-codex mcp add repoprimer -- npx -y @repoprimer/mcp@latest serve
+codex mcp add repoprimer -- npx -y @repoprimer/mcp@alpha serve
 ```
 
-长期使用时，建议把 MCP 配置固定在经过验证的版本，而不是一直使用 `latest`。
+长期使用时，建议把 MCP 配置固定在经过验证的具体版本，而不是一直跟随移动的
+dist-tag。
 
 ### 本地开发
 
