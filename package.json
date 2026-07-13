@@ -1,0 +1,66 @@
+{
+  "name": "@repoprimer/mcp",
+  "version": "0.1.0-alpha.0",
+  "description": "Fresh project context for every coding agent.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "bin": {
+    "repoprimer": "dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "docs",
+    "schemas",
+    "templates",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\"",
+    "build": "npm run clean && tsc -p tsconfig.json",
+    "test": "npm run build && node --test test",
+    "check": "npm test",
+    "start": "node dist/cli.js serve",
+    "prepack": "npm test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/repoprimer/repoprimer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/repoprimer/repoprimer/issues"
+  },
+  "homepage": "https://github.com/repoprimer/repoprimer#readme",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "coding-agent",
+    "project-context",
+    "project-handoff",
+    "local-first"
+  ],
+  "mcpName": "io.github.repoprimer/repoprimer",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,37 @@
+name: Feature request
+description: Propose a focused improvement to project handoff.
+title: "[Feature]: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Project-handoff problem
+      description: What can a user or agent not accomplish today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Describe the smallest useful behavior, not only an implementation.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Could this be handled by configuration, an adapter, or an existing tool?
+    validations:
+      required: true
+  - type: checkboxes
+    id: boundaries
+    attributes:
+      label: Scope check
+      options:
+        - label: This keeps the MCP runtime read-only.
+          required: true
+        - label: This does not require a cloud service, model API, telemetry, or database for core use.
+          required: true
+        - label: I have checked the roadmap and existing issues.
+          required: true

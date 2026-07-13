@@ -1,0 +1,39 @@
+# Agent Changelog
+
+## 2026-07-13
+
+- Created the initial local Git commit on `main` after verifying the configured
+  GitHub noreply author identity and the complete test suite.
+- Established RepoPrimer's English and Simplified Chinese public README.
+- Added Apache-2.0 licensing and initial changelog.
+- Added contribution, security, and community-conduct policies.
+- Documented architecture, durable project state, tasks, and accepted decisions.
+- Added cross-platform Node.js 22/24 CI and npm package dry-run verification.
+- Added GitHub issue forms, pull request guidance, and dependency update policy.
+- Implemented the project registry, opt-in discovery, legacy migration, and
+  explicit project identity handling.
+- Implemented configured Markdown reads, live Git status, bounded context
+  assembly, task counting, and CJK/English section search.
+- Implemented the `repoprimer` CLI and exactly four read-only MCP tools using
+  MCP TypeScript SDK v1.
+- Added thirteen automated tests covering registry compatibility and versioning,
+  stable project identity, path and symlink containment, full-document search,
+  budget-independent task counts, live Git context, CLI initialization, bounded
+  output, and a real stdio MCP handshake.
+- Verified `npm pack` output by installing the generated artifact in an empty
+  temporary directory and executing its CLI.
+- Hardened registry writes against duplicate-root identity drift and unsupported
+  future schemas; added stable-root checks for link/junction replacement.
+- Made task counts independent of excerpt budgets, searched the full allowed
+  document, bounded final context/list responses, validated CLI numeric options,
+  and switched Git status parsing to NUL-delimited porcelain records.
+- Extended CI to install the real tarball and complete a packed MCP handshake.
+- Migrated the local registry to `~/.repoprimer/registry.json` and registered
+  RepoPrimer while keeping the legacy registry unchanged.
+- Registered the local stdio server as Codex MCP `repoprimer` and verified a
+  real, ephemeral, read-only Codex run could list 16 projects and load fresh
+  context for `repoprimer` through the two expected tool calls.
+- Re-ran the privacy/path scan and npm audit after hardening; no personal paths,
+  private machine identifiers, high-severity findings, or dependency
+  vulnerabilities were found.
+- Kept publication explicitly pending; no GitHub or npm resources were created.

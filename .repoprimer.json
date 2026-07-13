@@ -1,0 +1,32 @@
+{
+  "$schema": "./schemas/project.schema.json",
+  "schemaVersion": 1,
+  "id": "repoprimer",
+  "label": "RepoPrimer",
+  "documents": [
+    {
+      "id": "state",
+      "role": "state",
+      "label": "Project state",
+      "path": "docs/PROJECT_STATE.md"
+    },
+    {
+      "id": "tasks",
+      "role": "tasks",
+      "label": "Tasks",
+      "path": "docs/TASKS.md"
+    },
+    {
+      "id": "decisions",
+      "role": "decisions",
+      "label": "Decisions",
+      "path": "docs/DECISIONS.md"
+    },
+    {
+      "id": "changelog",
+      "role": "changelog",
+      "label": "Agent changelog",
+      "path": "docs/CHANGELOG_AGENT.md"
+    }
+  ]
+}

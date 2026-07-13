@@ -1,0 +1,68 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: Test / ${{ matrix.os }} / Node ${{ matrix.node }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+        node: [22, 24]
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build and test
+        run: npm test
+
+  package:
+    name: Verify npm package
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Pack artifact
+        id: pack
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/repoprimer-pack" "$RUNNER_TEMP/repoprimer-smoke"
+          filename="$(npm pack --pack-destination "$RUNNER_TEMP/repoprimer-pack" | tail -n 1)"
+          echo "tarball=$RUNNER_TEMP/repoprimer-pack/$filename" >> "$GITHUB_OUTPUT"
+
+      - name: Install packed artifact
+        run: npm install --prefix "$RUNNER_TEMP/repoprimer-smoke" "${{ steps.pack.outputs.tarball }}" --no-audit --no-fund
+
+      - name: Smoke-test packed CLI and MCP handshake
+        run: node .github/scripts/packed-smoke.mjs "$RUNNER_TEMP/repoprimer-smoke/node_modules/.bin/repoprimer"
