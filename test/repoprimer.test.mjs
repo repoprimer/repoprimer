@@ -233,6 +233,31 @@ test('rejects a configured document that escapes through a symlink', (t) => {
   )
 })
 
+test('accepts a project root reached through an aliased ancestor path', (t) => {
+  const sandbox = temporaryDirectory(t)
+  const real = path.join(sandbox, 'real')
+  fs.mkdirSync(path.join(real, 'project', 'docs'), { recursive: true })
+  writeFile(path.join(real, 'project', 'docs', 'PROJECT_STATE.md'), '# State\n')
+
+  const alias = path.join(sandbox, 'alias')
+  try {
+    fs.symlinkSync(real, alias, process.platform === 'win32' ? 'junction' : 'dir')
+  } catch (error) {
+    if (error && ['EPERM', 'EACCES', 'ENOSYS'].includes(error.code)) {
+      t.skip(`Symlinks are unavailable in this environment: ${error.code}`)
+      return
+    }
+    throw error
+  }
+
+  // Ancestor aliasing (macOS /var -> /private/var, Windows 8.3 names) must not
+  // be mistaken for a root identity change; only a linked root itself is.
+  const documents = normalizeDocuments(path.join(alias, 'project'), [
+    { id: 'state', role: 'state', path: 'docs/PROJECT_STATE.md' },
+  ])
+  assert.equal(documents.length, 1)
+})
+
 test('rejects reads when a registered root is replaced by a link', (t) => {
   const sandbox = temporaryDirectory(t)
   const root = createProject(sandbox, 'replaceable-project')

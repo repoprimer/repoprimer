@@ -15,11 +15,6 @@ export function comparablePath(input: string): string {
   return process.platform === 'win32' ? normalized.toLowerCase() : normalized
 }
 
-function comparableLexicalPath(input: string): string {
-  const normalized = path.resolve(input).replaceAll('\\', '/')
-  return process.platform === 'win32' ? normalized.toLowerCase() : normalized
-}
-
 function realPathWithMissingTail(input: string): string {
   let cursor = path.resolve(input)
   const tail: string[] = []
@@ -39,10 +34,13 @@ export function resolveInside(root: string, relativePath: string): string {
   }
 
   const declaredRoot = path.resolve(root)
-  const rootReal = realPath(declaredRoot)
-  if (comparableLexicalPath(declaredRoot) !== comparableLexicalPath(rootReal)) {
+  // The root directory itself must not be (or have become) a link. Ancestor
+  // aliasing such as macOS /var -> /private/var or Windows 8.3 short names is
+  // benign and must not trip this check.
+  if (fs.lstatSync(declaredRoot, { throwIfNoEntry: false })?.isSymbolicLink()) {
     throw new Error(`Project root identity changed after registration: ${declaredRoot}`)
   }
+  const rootReal = realPath(declaredRoot)
   const target = realPathWithMissingTail(path.resolve(rootReal, relativePath))
   const rel = path.relative(rootReal, target)
 

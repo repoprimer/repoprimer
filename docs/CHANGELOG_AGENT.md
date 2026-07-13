@@ -2,6 +2,11 @@
 
 ## 2026-07-13
 
+- Published `repoprimer/repoprimer` on GitHub with private vulnerability
+  reporting, topics, README demo, measured brief size, and FAQ.
+- Fixed the root identity check that misfired on aliased ancestor paths
+  (macOS `/private/var`, Windows 8.3 names), which broke first CI on the
+  macOS and Windows runners; added an aliased-ancestor regression test.
 - Created the initial local Git commit on `main` after verifying the configured
   GitHub noreply author identity and the complete test suite.
 - Established RepoPrimer's English and Simplified Chinese public README.

@@ -7,6 +7,12 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [Unreleased]
 
+### Fixed
+
+- Project roots reached through benign ancestor aliasing (macOS
+  `/var` → `/private/var`, Windows 8.3 short names) are no longer rejected as
+  a root identity change; only a root that is itself a link is rejected.
+
 ### Added
 
 - TypeScript and Node.js project scaffold using MCP TypeScript SDK v1.
