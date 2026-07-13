@@ -89,3 +89,17 @@ copy to `~/.repoprimer/registry.json`; it does not modify the legacy file.
 
 **Why:** Existing multi-project users can adopt RepoPrimer without a flag day,
 while the public project gains a product-neutral schema and configuration path.
+
+## D-010 — Maintain English and Simplified Chinese public documentation
+
+**Status:** Accepted
+
+GitHub-facing product documentation, community policies, issue forms, pull
+request guidance, and release metadata are maintained in English and Simplified
+Chinese. The English Apache-2.0 `LICENSE` remains legally authoritative; the
+Chinese license guide is explicitly non-binding. Operational agent files,
+schemas, source code, and generated templates are not duplicated by locale.
+
+**Why:** Bilingual onboarding lowers the adoption barrier for both international
+and Chinese-speaking users without doubling the runtime context or adding
+localization machinery to the v0.1 core.

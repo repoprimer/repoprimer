@@ -1,3 +1,5 @@
+[English](SECURITY.md) | [简体中文](SECURITY.zh-CN.md)
+
 # Security Policy
 
 RepoPrimer reads local project documentation and Git metadata on behalf of

@@ -1,3 +1,5 @@
+[English](CONTRIBUTING.md) | [简体中文](CONTRIBUTING.zh-CN.md)
+
 # Contributing to RepoPrimer
 
 Thank you for helping build a small, reliable project handoff layer for coding

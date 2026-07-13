@@ -41,16 +41,19 @@ embeddings, cloud services, telemetry, and a database.
 - Initial local commit created on `main`; the worktree is clean.
 - Core registry, document, Git, context, search, CLI, and MCP implementations compile.
 - The public MCP surface contains exactly four read-only tools.
-- Thirteen automated tests pass, including a real stdio MCP client handshake,
+- Fourteen automated tests pass, including a real stdio MCP client handshake,
   full-document CJK search, legacy registry compatibility, bounded context,
-  stable project identity, and symlink escape rejection.
+  stable project identity, symlink escape rejection, and bilingual public-doc
+  coverage.
 - A packed artifact installs and runs successfully in an empty temporary directory.
 - `~/.repoprimer/registry.json` was migrated locally from the legacy registry,
   and RepoPrimer is explicitly registered without changing the legacy source file.
 - The local stdio server is registered in Codex as `repoprimer`; an ephemeral,
   read-only Codex CLI run successfully called `list_projects` and
   `get_project_context` and selected project `repoprimer` from 16 projects.
-- Documentation, governance, issue templates, and CI foundations are present.
+- User-facing GitHub documentation, governance files, issue forms, and the pull
+  request template are available in English and Simplified Chinese. CI
+  foundations are present.
 - GitHub organization/repository do not yet exist.
 - npm package has not been published.
 - MCP Registry entry has not been created.

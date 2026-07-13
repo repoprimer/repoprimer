@@ -37,3 +37,8 @@
   private machine identifiers, high-severity findings, or dependency
   vulnerabilities were found.
 - Kept publication explicitly pending; no GitHub or npm resources were created.
+- Added paired English and Simplified Chinese README, architecture, changelog,
+  contribution, security, conduct, license-guide, and translation-policy files.
+- Added separate English and Simplified Chinese issue forms, a bilingual pull
+  request template, bilingual package metadata, and an automated public-doc
+  coverage test; the suite now contains fourteen passing tests.

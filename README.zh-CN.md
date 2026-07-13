@@ -1,5 +1,7 @@
 # RepoPrimer
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 **让每个编码 Agent 开工时，都拿到最新的项目上下文。**
 
 RepoPrimer 是一个 local-first、运行时只读的项目交接层。它把项目已有的
@@ -127,16 +129,20 @@ RepoPrimer 配置或用户级注册表，但 MCP 只读工具不会隐式调用�
 - 源码索引和自主仓库分析；
 - 模型推理、API Key 或遥测。
 
-当前设计与进度见 [架构](docs/ARCHITECTURE.md)、[决策](docs/DECISIONS.md) 和
+当前设计与进度见 [架构](docs/ARCHITECTURE.zh-CN.md)、[决策](docs/DECISIONS.md) 和
 [任务](docs/TASKS.md)。
 
 ## 参与贡献
 
 RepoPrimer 正在被整理为独立开源项目。提交修改前请阅读
-[CONTRIBUTING.md](CONTRIBUTING.md)，并遵守
-[CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)。安全问题请按照
-[SECURITY.md](SECURITY.md) 私下报告，不要提交公开 Issue。
+[贡献指南](CONTRIBUTING.zh-CN.md)，并遵守
+[社区行为准则](CODE_OF_CONDUCT.zh-CN.md)。安全问题请按照
+[安全策略](SECURITY.zh-CN.md) 私下报告，不要提交公开 Issue。
+
+面向 GitHub 用户的内容同时维护英文和简体中文版本，具体约定见
+[翻译维护规则](docs/I18N.zh-CN.md)。
 
 ## 许可证
 
-采用 [Apache License 2.0](LICENSE)。
+采用 [Apache License 2.0](LICENSE)。中文理解指南见
+[Apache License 2.0 中文说明](LICENSE.zh-CN.md)，法律效力以英文许可证为准。

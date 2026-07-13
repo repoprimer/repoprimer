@@ -1,0 +1,66 @@
+name: 缺陷报告（简体中文）
+description: 报告可复现且不符合 RepoPrimer 约定的行为。
+title: "[缺陷] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈。提交前请移除项目私密内容、凭据、用户名和机器专属路径。
+  - type: input
+    id: version
+    attributes:
+      label: RepoPrimer 版本
+      description: 请填写软件包版本或提交哈希。
+      placeholder: 例如：0.1.0-alpha.0 或提交哈希
+    validations:
+      required: true
+  - type: dropdown
+    id: operating-system
+    attributes:
+      label: 操作系统
+      options:
+        - Windows
+        - macOS
+        - Linux
+        - 其他
+    validations:
+      required: true
+  - type: input
+    id: node
+    attributes:
+      label: Node.js 版本
+      placeholder: 例如：22.x 或 24.x
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 最小复现步骤
+      description: 请使用虚构的项目数据，并附上完整命令或 MCP 调用。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期行为
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际行为
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: 补充信息
+      description: 如有帮助，请附上已脱敏的日志或配置。
+  - type: checkboxes
+    id: security
+    attributes:
+      label: 安全确认
+      options:
+        - label: 此报告不披露安全漏洞；涉及安全的问题将按照 SECURITY.md 私下报告。
+          required: true
