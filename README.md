@@ -9,6 +9,15 @@ Markdown documentation you already maintain with live Git state, then exposes
 a compact startup brief to Codex, Claude, Cursor, and other MCP-compatible
 coding agents.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/repoprimer/repoprimer/main/.github/assets/demo.svg" alt="repoprimer context output: a compact brief with project state, tasks, decisions, and live Git status" width="720">
+</p>
+
+One `repoprimer context` call returns a bounded startup brief — project state,
+open tasks, accepted decisions, and live Git status. On this repository the
+compact brief measures about 3 KB (≈800 tokens, within the 6,000-character
+default budget) instead of a multi-turn cold-start exploration.
+
 > Status: early development. The npm package has not been published yet. The
 > package commands below describe the intended public interface; use the
 > source workflow while developing locally.
@@ -139,6 +148,26 @@ and text search. The following are intentionally out of scope:
 
 See [Architecture](docs/ARCHITECTURE.md), [Decisions](docs/DECISIONS.md), and
 [Tasks](docs/TASKS.md) for the current design and implementation status.
+
+## FAQ
+
+### Why not just let the agent explore the repository itself?
+
+It can, and RepoPrimer does not prevent that. The difference is the first
+turn: exploration is re-run in every session by every agent, varies between
+runs, and spends context-window tokens on rediscovery. RepoPrimer makes the
+first turn deterministic and bounded — every agent starts from the same brief
+within a fixed character budget, and deeper reads remain available through
+`get_document` and `search_project`.
+
+### How does this relate to CLAUDE.md or AGENTS.md?
+
+They are complementary. Those files hold durable instructions for one
+repository, read by the agents that support them. RepoPrimer adds what a
+static file cannot: live Git state, a multi-project registry, bounded
+responses, and one context source shared by every MCP-compatible agent. A
+project config can map `CLAUDE.md` or `AGENTS.md` into the document set
+RepoPrimer serves.
 
 ## Contributing
 

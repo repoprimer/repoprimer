@@ -8,6 +8,14 @@ RepoPrimer 是一个 local-first、运行时只读的项目交接层。它把项
 Markdown 文档与实时 Git 状态组合成紧凑的开工简报，并通过 MCP 提供给 Codex、
 Claude、Cursor 等编码 Agent。
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/repoprimer/repoprimer/main/.github/assets/demo.svg" alt="repoprimer context 输出：包含项目状态、任务、决策与实时 Git 状态的紧凑简报" width="720">
+</p>
+
+一次 `repoprimer context` 调用即返回一份有界的开工简报——项目状态、未完成
+任务、既定决策与实时 Git 状态。以本仓库实测，紧凑简报约 3 KB（≈800 token，
+默认预算上限 6,000 字符），替代多轮冷启动探索。
+
 > 当前状态：早期开发。npm 包尚未公开发布。下文中的包命令是计划中的公共接口；
 > 本地开发阶段请使用源码流程。
 
@@ -129,6 +137,22 @@ RepoPrimer 配置或用户级注册表，但 MCP 只读工具不会隐式调用�
 
 当前设计与进度见 [架构（英文）](docs/ARCHITECTURE.md)、
 [决策（英文）](docs/DECISIONS.md) 和 [任务（英文）](docs/TASKS.md)。
+
+## 常见问题
+
+### 为什么不直接让 Agent 自己探索仓库？
+
+当然可以，RepoPrimer 也不阻止这样做。区别在第一轮：探索在每个会话、每个
+Agent 中都要重跑一遍，结果因运行而异，还要消耗上下文窗口 token 做重复发现。
+RepoPrimer 让第一轮变得确定且有界——所有 Agent 从同一份固定预算内的简报
+出发，需要深入时仍可通过 `get_document` 与 `search_project` 继续读取。
+
+### 它和 CLAUDE.md、AGENTS.md 是什么关系？
+
+互补关系。那些文件承载单个仓库的持久指令，由支持它们的 Agent 各自读取。
+RepoPrimer 补充静态文件做不到的部分：实时 Git 状态、多项目注册表、有界
+响应，以及一份被所有 MCP 兼容 Agent 共享的上下文来源。项目配置可以把
+`CLAUDE.md` 或 `AGENTS.md` 直接映射进 RepoPrimer 提供的文档集。
 
 ## 参与贡献
 
