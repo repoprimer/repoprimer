@@ -92,7 +92,7 @@ while the public project gains a product-neutral schema and configuration path.
 
 ## D-010 — Maintain English and Simplified Chinese public documentation
 
-**Status:** Accepted
+**Status:** Superseded by D-011
 
 GitHub-facing product documentation, community policies, issue forms, pull
 request guidance, and release metadata are maintained in English and Simplified
@@ -103,3 +103,19 @@ schemas, source code, and generated templates are not duplicated by locale.
 **Why:** Bilingual onboarding lowers the adoption barrier for both international
 and Chinese-speaking users without doubling the runtime context or adding
 localization machinery to the v0.1 core.
+
+## D-011 — Use English-first public communication with a Chinese README
+
+**Status:** Accepted
+
+The root `README.md`, GitHub About text, npm metadata, governance documents,
+issue forms, pull request template, changelog, license, and architecture use
+English as their canonical language. `README.zh-CN.md` is a complete,
+maintained Simplified Chinese onboarding path and links back to English.
+Chinese issues and feedback remain welcome.
+
+**Why:** A benchmark of mature repositories led by Chinese creators and teams
+showed that globally oriented developer infrastructure overwhelmingly defaults
+to English and localizes the README or selected product documentation, while
+keeping low-frequency governance files single-source. This communicates an
+international project identity and reduces translation drift.

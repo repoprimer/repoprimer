@@ -1,6 +1,6 @@
 # RepoPrimer
 
-[English](README.md) | [简体中文](README.zh-CN.md)
+**English** · [简体中文](README.zh-CN.md)
 
 **Fresh project context for every coding agent.**
 
@@ -150,10 +150,10 @@ RepoPrimer is being prepared as an independent open-source project. Please read
 [Code of Conduct](CODE_OF_CONDUCT.md). Security issues should follow
 [SECURITY.md](SECURITY.md), not the public issue tracker.
 
-User-facing GitHub content is maintained in English and Simplified Chinese;
-see the [translation policy](docs/I18N.md).
+English is the canonical language for repository metadata and project
+governance. The complete Simplified Chinese README provides a secondary
+onboarding path, and issues or feedback in Chinese are welcome.
 
 ## License
 
-Licensed under the [Apache License 2.0](LICENSE). A non-binding
-[Simplified Chinese guide](LICENSE.zh-CN.md) is also available.
+Licensed under the [Apache License 2.0](LICENSE).

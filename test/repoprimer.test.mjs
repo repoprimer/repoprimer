@@ -436,32 +436,13 @@ test('stdio MCP server completes initialization, tools/list, and tools/call', as
   }
 })
 
-test('public GitHub documentation has English and Simplified Chinese variants', () => {
-  const documentPairs = [
-    ['README.md', 'README.zh-CN.md'],
-    ['CHANGELOG.md', 'CHANGELOG.zh-CN.md'],
-    ['CODE_OF_CONDUCT.md', 'CODE_OF_CONDUCT.zh-CN.md'],
-    ['CONTRIBUTING.md', 'CONTRIBUTING.zh-CN.md'],
-    ['SECURITY.md', 'SECURITY.zh-CN.md'],
-    ['docs/ARCHITECTURE.md', 'docs/ARCHITECTURE.zh-CN.md'],
-    ['docs/I18N.md', 'docs/I18N.zh-CN.md'],
-  ]
-
-  for (const [englishPath, chinesePath] of documentPairs) {
-    const english = fs.readFileSync(path.join(repositoryRoot, englishPath), 'utf8')
-    const chinese = fs.readFileSync(path.join(repositoryRoot, chinesePath), 'utf8')
-    assert.match(english, new RegExp(path.basename(chinesePath).replaceAll('.', '\\.')))
-    assert.match(chinese, new RegExp(path.basename(englishPath).replaceAll('.', '\\.')))
-  }
-
-  for (const issueForm of ['bug.yml', 'bug-zh.yml', 'feature.yml', 'feature-zh.yml']) {
-    assert.equal(fs.existsSync(path.join(repositoryRoot, '.github', 'ISSUE_TEMPLATE', issueForm)), true)
-  }
-
-  assert.equal(fs.existsSync(path.join(repositoryRoot, 'LICENSE.zh-CN.md')), true)
+test('uses English-first metadata with a Simplified Chinese README entry', () => {
+  const english = fs.readFileSync(path.join(repositoryRoot, 'README.md'), 'utf8')
+  const chinese = fs.readFileSync(path.join(repositoryRoot, 'README.zh-CN.md'), 'utf8')
   const packageJson = JSON.parse(fs.readFileSync(path.join(repositoryRoot, 'package.json'), 'utf8'))
-  assert.match(packageJson.description, /[\u4e00-\u9fff]/)
+
+  assert.match(english, /\*\*English\*\* · \[简体中文\]\(README\.zh-CN\.md\)/)
+  assert.match(chinese, /\[English\]\(README\.md\) · \*\*简体中文\*\*/)
+  assert.doesNotMatch(packageJson.description, /[\u4e00-\u9fff]/)
   assert.ok(packageJson.files.includes('README.zh-CN.md'))
-  assert.ok(packageJson.files.includes('CHANGELOG.zh-CN.md'))
-  assert.ok(packageJson.files.includes('LICENSE.zh-CN.md'))
 })

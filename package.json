@@ -1,7 +1,7 @@
 {
   "name": "@repoprimer/mcp",
   "version": "0.1.0-alpha.0",
-  "description": "Fresh project context for every coding agent · 为每个编码 Agent 提供最新项目上下文",
+  "description": "Local-first, read-only project context for coding agents via MCP.",
   "type": "module",
   "license": "Apache-2.0",
   "bin": {
@@ -23,9 +23,7 @@
     "README.md",
     "README.zh-CN.md",
     "LICENSE",
-    "LICENSE.zh-CN.md",
-    "CHANGELOG.md",
-    "CHANGELOG.zh-CN.md"
+    "CHANGELOG.md"
   ],
   "scripts": {
     "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\"",

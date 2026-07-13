@@ -43,16 +43,17 @@ embeddings, cloud services, telemetry, and a database.
 - The public MCP surface contains exactly four read-only tools.
 - Fourteen automated tests pass, including a real stdio MCP client handshake,
   full-document CJK search, legacy registry compatibility, bounded context,
-  stable project identity, symlink escape rejection, and bilingual public-doc
-  coverage.
+  stable project identity, symlink escape rejection, and the English-first
+  README language entry.
 - A packed artifact installs and runs successfully in an empty temporary directory.
 - `~/.repoprimer/registry.json` was migrated locally from the legacy registry,
   and RepoPrimer is explicitly registered without changing the legacy source file.
 - The local stdio server is registered in Codex as `repoprimer`; an ephemeral,
   read-only Codex CLI run successfully called `list_projects` and
   `get_project_context` and selected project `repoprimer` from 16 projects.
-- User-facing GitHub documentation, governance files, issue forms, and the pull
-  request template are available in English and Simplified Chinese. CI
+- GitHub and npm metadata, governance files, contribution templates, and
+  architecture documentation use English as the canonical language. A complete
+  Simplified Chinese README provides the secondary onboarding path. CI
   foundations are present.
 - GitHub organization/repository do not yet exist.
 - npm package has not been published.

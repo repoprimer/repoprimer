@@ -1,7 +1,5 @@
 # Architecture
 
-[English](ARCHITECTURE.md) | [简体中文](ARCHITECTURE.zh-CN.md)
-
 RepoPrimer is a local-first project handoff layer, not a general-purpose memory
 system. Its architecture keeps project facts inspectable and the runtime trust
 boundary small.

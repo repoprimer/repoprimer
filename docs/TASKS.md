@@ -14,8 +14,8 @@ Last updated: 2026-07-13
 - [x] Expose the four read-only MCP tools over stdio using MCP SDK v1.
 - [x] Implement explicit CLI setup, diagnostics, context preview, and server startup.
 - [x] Verify the packed artifact installs and runs in an empty directory.
-- [x] Provide paired English and Simplified Chinese GitHub documentation and
-      contribution templates, with an automated coverage check.
+- [x] Use English as the default public language and provide a complete
+      Simplified Chinese README as the secondary onboarding path.
 - [ ] Run the test suite on Windows, macOS, and Linux with Node.js 22 and 24.
 
 ## Before public release

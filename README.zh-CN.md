@@ -1,6 +1,6 @@
 # RepoPrimer
 
-[English](README.md) | [简体中文](README.zh-CN.md)
+[English](README.md) · **简体中文**
 
 **让每个编码 Agent 开工时，都拿到最新的项目上下文。**
 
@@ -129,20 +129,18 @@ RepoPrimer 配置或用户级注册表，但 MCP 只读工具不会隐式调用�
 - 源码索引和自主仓库分析；
 - 模型推理、API Key 或遥测。
 
-当前设计与进度见 [架构](docs/ARCHITECTURE.zh-CN.md)、[决策](docs/DECISIONS.md) 和
-[任务](docs/TASKS.md)。
+当前设计与进度见 [架构（英文）](docs/ARCHITECTURE.md)、
+[决策（英文）](docs/DECISIONS.md) 和 [任务（英文）](docs/TASKS.md)。
 
 ## 参与贡献
 
 RepoPrimer 正在被整理为独立开源项目。提交修改前请阅读
-[贡献指南](CONTRIBUTING.zh-CN.md)，并遵守
-[社区行为准则](CODE_OF_CONDUCT.zh-CN.md)。安全问题请按照
-[安全策略](SECURITY.zh-CN.md) 私下报告，不要提交公开 Issue。
+[贡献指南（英文）](CONTRIBUTING.md)，并遵守
+[社区行为准则（英文）](CODE_OF_CONDUCT.md)。安全问题请按照
+[安全策略（英文）](SECURITY.md) 私下报告，不要提交公开 Issue。
 
-面向 GitHub 用户的内容同时维护英文和简体中文版本，具体约定见
-[翻译维护规则](docs/I18N.zh-CN.md)。
+仓库默认使用英文进行公共协作，以便服务全球开发者；中文 Issue 和反馈同样欢迎。
 
 ## 许可证
 
-采用 [Apache License 2.0](LICENSE)。中文理解指南见
-[Apache License 2.0 中文说明](LICENSE.zh-CN.md)，法律效力以英文许可证为准。
+采用 [Apache License 2.0](LICENSE)。

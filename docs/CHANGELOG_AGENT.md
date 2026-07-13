@@ -42,3 +42,9 @@
 - Added separate English and Simplified Chinese issue forms, a bilingual pull
   request template, bilingual package metadata, and an automated public-doc
   coverage test; the suite now contains fourteen passing tests.
+- Benchmarked more than a dozen popular repositories led by Chinese creators
+  or teams.
+  Before publication, simplified the initial full-pair translation approach to
+  an English-first repository with one complete Simplified Chinese README;
+  governance, metadata, issue forms, pull request guidance, changelog, license,
+  and architecture now retain a single English canonical source.
