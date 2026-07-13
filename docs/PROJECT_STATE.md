@@ -10,15 +10,15 @@ state into compact, read-only MCP context.
 
 ## Current phase
 
-Functional local `0.1.0-alpha.0`. The GitHub organization now exists; the
-repository and package are not yet published.
+Published alpha. `repoprimer/repoprimer` is public with a green CI matrix, and
+`@repoprimer/mcp@0.1.0-alpha.0` is on npm under the `alpha` dist-tag.
 
 ## Confirmed identity
 
 - Product: RepoPrimer
 - GitHub organization: `repoprimer` (created 2026-07-13)
-- Planned repository: `repoprimer/repoprimer`
-- Planned npm package: `@repoprimer/mcp`
+- Repository: `repoprimer/repoprimer` (public since 2026-07-13)
+- npm package: `@repoprimer/mcp` (`0.1.0-alpha.0` on the `alpha` dist-tag)
 - CLI command: `repoprimer`
 - MCP server ID: `io.github.repoprimer/repoprimer`
 - License: Apache-2.0
@@ -42,10 +42,10 @@ embeddings, cloud services, telemetry, and a database.
 - Initial local commit created on `main`; the worktree is clean.
 - Core registry, document, Git, context, search, CLI, and MCP implementations compile.
 - The public MCP surface contains exactly four read-only tools.
-- Fourteen automated tests pass, including a real stdio MCP client handshake,
+- Fifteen automated tests pass, including a real stdio MCP client handshake,
   full-document CJK search, legacy registry compatibility, bounded context,
-  stable project identity, symlink escape rejection, and the English-first
-  README language entry.
+  stable project identity, symlink escape rejection, aliased-ancestor root
+  acceptance, and the English-first README language entry.
 - A packed artifact installs and runs successfully in an empty temporary directory.
 - `~/.repoprimer/registry.json` was migrated locally from the legacy registry,
   and RepoPrimer is explicitly registered without changing the legacy source file.
@@ -56,13 +56,15 @@ embeddings, cloud services, telemetry, and a database.
   architecture documentation use English as the canonical language. A complete
   Simplified Chinese README provides the secondary onboarding path. CI
   foundations are present.
-- The GitHub organization exists at `https://github.com/repoprimer`; the
-  `repoprimer/repoprimer` repository has not yet been created.
-- npm package has not been published.
+- The public repository lives at `https://github.com/repoprimer/repoprimer`
+  with private vulnerability reporting enabled, topics set, and the CI matrix
+  (Ubuntu/macOS/Windows × Node 22/24 plus a packed smoke test) green.
+- `@repoprimer/mcp@0.1.0-alpha.0` is published to npm under the `alpha`
+  dist-tag; README install commands reference `@alpha`.
 - MCP Registry entry has not been created.
 
 ## Next milestone
 
-Create and push the public `repoprimer/repoprimer` repository, run its CI matrix,
+Verify the published package end to end via `npx @repoprimer/mcp@alpha`,
 connect one additional MCP client, and begin the compatibility migration that
 lets VoxPilot consume RepoPrimer core.

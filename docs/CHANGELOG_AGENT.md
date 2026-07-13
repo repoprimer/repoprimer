@@ -2,6 +2,10 @@
 
 ## 2026-07-13
 
+- Published `@repoprimer/mcp@0.1.0-alpha.0` to npm under the `alpha` dist-tag
+  (prerelease may not occupy `latest`); switched README install commands from
+  `@latest` to `@alpha` accordingly. The 2FA-gated publish was completed from
+  the maintainer's own terminal.
 - Published `repoprimer/repoprimer` on GitHub with private vulnerability
   reporting, topics, README demo, measured brief size, and FAQ.
 - Fixed the root identity check that misfired on aliased ancestor paths
